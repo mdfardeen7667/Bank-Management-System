@@ -1,0 +1,26 @@
+[
+    {
+        "name": "MD FARDEEN",
+        "age": 20,
+        "email": "fardeenr980@gmail.com",
+        "pin": 2314,
+        "accountNo": 1234,
+        "balace": 0
+    },
+    {
+        "name": "MD FARHAN",
+        "age": 21,
+        "email": "farhan980@gmail.com",
+        "pin": 8789,
+        "accountNo": "6bP^f10",
+        "balace": 55000
+    },
+    {
+        "name": "Md Fardeen",
+        "age": 21,
+        "email": "fardeer980@gmail.com",
+        "pin": "7667",
+        "accountNo": "IGI3883$",
+        "balance": 0
+    }
+]
